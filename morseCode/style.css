@@ -1,0 +1,111 @@
+/* Reset básico */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Corpo */
+body {
+  background: linear-gradient(135deg, #1F1F1F, #2E2E2E);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container principal */
+.container {
+  background-color: #333;
+  width: min(90%, 500px);
+  padding: 2.5em;
+  border-radius: 1em;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Título */
+h1 {
+  font-size: 2em;
+  color: #f0f0f0;
+  text-align: center;
+  margin-bottom: 1.5em;
+}
+
+/* Labels */
+label {
+  display: block;
+  font-weight: 600;
+  margin: 1.5em 0 0.5em 0;
+  color: #f0f0f0;
+}
+
+/* Textarea */
+textarea {
+  resize: none;
+  border: 1px solid #555;
+  border-radius: 0.5em;
+  padding: 0.75em;
+  width: 100%;
+  font-size: 1em;
+  background-color: #222;
+  color: #fff;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+textarea:focus {
+  border-color: #00BFFF;
+  box-shadow: 0 0 5px #00BFFF;
+  outline: none;
+}
+
+/* Botão */
+.btn-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1em;
+}
+
+button {
+  background-color: #00BFFF;
+  color: #fff;
+  border: none;
+  padding: 0.8em 2em;
+  border-radius: 0.5em;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #009ACD;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Parágrafos */
+p {
+  margin-top: 1em;
+  font-weight: 600;
+  color: #f0f0f0;
+}
+
+p span {
+  font-weight: 400;
+  display: inline-block;
+  padding: 0.5em 0;
+  word-wrap: break-word;
+}
+@media(max-width: 400px){
+  .container {
+    padding: 1.5em;
+  }
+
+  button {
+    width: 100%;
+    text-align: center;
+  }
+}
